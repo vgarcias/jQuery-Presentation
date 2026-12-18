@@ -22,3 +22,7 @@ $('#slides').presentation({
   nextText: 'Next', //Text for the Next link
   transition: 'fade' //Possible values are 'fade', 'show/hide', 'slide'
 });
+
+Requesting changes
+------------------
+This repository does not accept pull requests. Any change, fix or improvement must be requested through an issue: https://github.com/vgarcias/jQuery-Presentation/issues/new
